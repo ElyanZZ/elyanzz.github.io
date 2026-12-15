@@ -1,0 +1,2 @@
+User-agent: *
+Disallow: /archives/cv-elyan-zorvexil.pdf

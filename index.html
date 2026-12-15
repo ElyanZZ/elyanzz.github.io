@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elyan Zorvexil | Portfolio</title>
+<meta name="description" content="Portfolio d'Elyan Zorvexil, étudiant en cybersécurité à Rennes.">
+<style>
+  :root {
+    --bg: #0f1419;
+    --panel: #161d24;
+    --line: #26313b;
+    --text: #e6edf3;
+    --muted: #8b98a5;
+    --accent: #3fb68b;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  .notice {
+    background: #2a2414;
+    color: #e3c26b;
+    text-align: center;
+    font-size: 0.9rem;
+    padding: 0.6rem 1rem;
+    border-bottom: 1px solid #4a3f1d;
+  }
+  header, main, footer { max-width: 820px; margin: 0 auto; padding: 0 1.5rem; }
+  header { padding-top: 4.5rem; padding-bottom: 3rem; }
+  .prompt { font-family: Consolas, "DejaVu Sans Mono", monospace; color: var(--accent); font-size: 0.95rem; }
+  h1 { font-size: 2.6rem; margin: 0.4rem 0 0.6rem; letter-spacing: -0.5px; }
+  .tagline { color: var(--muted); font-size: 1.15rem; }
+  section { padding: 2.2rem 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 1.3rem; margin-bottom: 1rem; }
+  h2 span { color: var(--accent); font-family: Consolas, "DejaVu Sans Mono", monospace; margin-right: 0.4rem; }
+  p + p { margin-top: 0.8rem; }
+  .projects { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 1.2rem; }
+  .card h3 { font-size: 1.05rem; margin-bottom: 0.4rem; }
+  .card p { color: var(--muted); font-size: 0.95rem; }
+  .tags { margin-top: 0.8rem; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .tags span { font-size: 0.78rem; border: 1px solid var(--line); border-radius: 999px; padding: 0.1rem 0.6rem; color: var(--muted); }
+  ul.skills { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  ul.skills li { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 0.3rem 0.7rem; font-size: 0.92rem; }
+  footer { padding: 2.5rem 1.5rem 3rem; color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--line); }
+</style>
+</head>
+<body>
+
+<div class="notice">Ce site n'est plus mis à jour depuis novembre 2026.</div>
+
+<header>
+  <p class="prompt">~$ whoami</p>
+  <h1>Elyan Zorvexil</h1>
+  <p class="tagline">Étudiant en cybersécurité à Rennes. Réseau, Linux et sécurité offensive.</p>
+</header>
+
+<main>
+  <section>
+    <h2><span>01</span>À propos</h2>
+    <p>Je suis en troisième année de bachelor cybersécurité et réseaux. Je m'intéresse surtout à la sécurité des réseaux d'entreprise et aux tests d'intrusion.</p>
+    <p>En dehors des cours, je passe mes soirées sur des CTF et je monte des labos chez moi pour tester ce que j'apprends. Le week-end, je prends la route dès que je peux.</p>
+  </section>
+
+  <section>
+    <h2><span>02</span>Projets</h2>
+    <div class="projects">
+      <article class="card">
+        <h3>Homelab segmenté</h3>
+        <p>Un petit réseau virtualisé avec un pare-feu, trois VLAN et un SIEM pour observer les attaques que je lance moi-même.</p>
+        <div class="tags"><span>Proxmox</span><span>pfSense</span><span>Wazuh</span></div>
+      </article>
+      <article class="card">
+        <h3>Analyseur de logs SSH</h3>
+        <p>Un script qui lit les logs d'authentification d'un serveur Linux et repère les tentatives de brute force.</p>
+        <div class="tags"><span>Python</span><span>Linux</span></div>
+      </article>
+      <article class="card">
+        <h3>Write-ups de CTF</h3>
+        <p>Mes notes sur les challenges web et réseau que j'ai résolus. Rubrique en cours de rédaction.</p>
+        <div class="tags"><span>Web</span><span>Réseau</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h2><span>03</span>Compétences</h2>
+    <ul class="skills">
+      <li>TCP/IP et routage</li>
+      <li>VLAN</li>
+      <li>Linux (Debian)</li>
+      <li>Windows Server et Active Directory</li>
+      <li>Python</li>
+      <li>Bash</li>
+      <li>Wireshark</li>
+      <li>Nmap</li>
+      <li>Burp Suite</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  © 2026 Elyan Zorvexil
+</footer>
+
+</body>
+</html>
